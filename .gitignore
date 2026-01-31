@@ -1,0 +1,36 @@
+# System
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+dist/
+.env
+.env.local
+
+# Python
+venv/
+env/
+.venv/
+build/
+develop-eggs/
+eggs/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Project Data (Too large for git)
+data/
+backend/model/*.pth
+!backend/model/.keep
+
+# Project Artifacts
+.gemini/
+.idea/
+.vscode/
